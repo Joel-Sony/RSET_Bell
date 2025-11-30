@@ -30,6 +30,6 @@ urlpatterns = [
     url(r'^logout/', logout_user),
 
     #REST endpoints
-    path('api/building/<str:building_name>/status/', get_building_status),
-    path('api/profile/<str:profile_name>/bells/', get_profile_bells),
+    path('api/building/<str:building_name>', get_building_status),
+    path('api/profile/<str:profile_name>', get_profile_bells),
 ]
