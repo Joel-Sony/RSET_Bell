@@ -12,7 +12,7 @@ def get_building_status(request, building_name):
             "pg": pg_current,
             "ke": ke_current
         }
-
+        
         if building_name not in building_map:
             return Response({"error": "Invalid building name"}, status=400)
 
