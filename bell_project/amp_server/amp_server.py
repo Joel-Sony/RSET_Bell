@@ -37,16 +37,14 @@ if __name__ == "__main__":
 	    server_socket.bind((socket.gethostname(),port))
 
 	except socket.error as msg:
-
-	    print 'socket not binding ' ,msg[0],'\n',msg[1]
-
-	print 'socket binded to port {0} '.format(socket.gethostname())
+	    print ('socket not binding ' ,msg[0],'\n',msg[1])
+	print('socket binded to port {0} '.format(socket.gethostname()))
 
 	server_socket.listen(5)
 	
 	while True:
 
 		(Client_Socket,address) = server_socket.accept()  #blocking call
-		print "accepted ",address
+		print("accepted ",address)
 		t = threading.Thread(target = amp_controller, args = (Client_Socket,)) #starting thread for each client
 		t.start()

@@ -326,3 +326,7 @@ class pg_current(models.Model):
 class ke_current(models.Model):
     """docstring for current"""
     name = models.CharField(max_length = 50,unique = True)      
+
+class AmpStatus(models.Model):
+    status = models.CharField(max_length=10)  # "on" / "off"
+    updated_at = models.DateTimeField(auto_now=True)

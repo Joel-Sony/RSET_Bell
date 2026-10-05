@@ -19,12 +19,10 @@ current_status = 'off'
 def amp_controller(status):
 	if status == 'on' and current_status == 'off':
 		GPIO.output(amp_out,False)
-		print "amp_on"
+		print("amp_on")
 	if status == 'off' and current_status == 'on':
 		GPIO.output(amp_out,True)
-		print "amp_off"
-
-
+		print("amp_off")
 
 if __name__ == '__main__':
 	

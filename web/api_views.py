@@ -37,3 +37,9 @@ def get_profile_bells(request, profile_name):
         return Response({"error": "Profile not found"}, status=404)
     except Exception as e:
         return Response({"error": str(e)}, status=500)
+
+# @api_view(['GET'])
+# def get_amp_status(request):
+    
+
+        

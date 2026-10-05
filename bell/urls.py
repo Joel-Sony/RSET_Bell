@@ -32,4 +32,5 @@ urlpatterns = [
     #REST endpoints
     path('api/building/<str:building_name>', get_building_status),
     path('api/profile/<str:profile_name>', get_profile_bells),
+    # path("api/amp/status", get_amp_status),
 ]
